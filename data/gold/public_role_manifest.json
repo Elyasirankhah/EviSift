@@ -1,0 +1,55 @@
+{
+  "created_at": "2026-10-21T15:16:16Z",
+  "scored_fields": [
+    "research_objective",
+    "methods",
+    "results"
+  ],
+  "unscored_fields": [
+    "data",
+    "limitations"
+  ],
+  "note": "Official author splits. The test abstracts are the evaluation. Development and training files are checksummed and are not scored.",
+  "sources": [
+    {
+      "dataset": "pubmed-200k-rct",
+      "split": "dev",
+      "sha256": "b2cab6d765608cd616a98a4b98ac639ff4da04baf1fb9539db13388084ec6b96",
+      "papers": 2500,
+      "sentences": 28932,
+      "scored": false
+    },
+    {
+      "dataset": "pubmed-200k-rct",
+      "split": "test",
+      "sha256": "28186b4944b8855e62e210e3d5009d9718fef214095432eb53c2d6c79a4cf9bf",
+      "papers": 2500,
+      "sentences": 29493,
+      "scored": true
+    },
+    {
+      "dataset": "csabstruct",
+      "split": "dev",
+      "sha256": "37d8fc9a932516b290afacd4d294111141ce31c503260de8be145bd4b28d62f5",
+      "papers": 295,
+      "sentences": 2026,
+      "scored": false
+    },
+    {
+      "dataset": "csabstruct",
+      "split": "test",
+      "sha256": "de6dfac6e8efed842b45764b1b1c551d72d14da849022544bba95a8a1dcc09cc",
+      "papers": 226,
+      "sentences": 1349,
+      "scored": true
+    },
+    {
+      "dataset": "csabstruct",
+      "split": "train",
+      "sha256": "0d184597fc87640e0a51d439ed3e3ccff68a28125da6151a3e86005b202829b1",
+      "papers": 1668,
+      "sentences": 11333,
+      "scored": false
+    }
+  ]
+}
