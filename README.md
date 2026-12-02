@@ -9,7 +9,7 @@ Reproducible code for training SciBERT role-unit classifiers and scoring them on
 ## Paper
 
 - **Title:** EviSift: Reliable Model Selection for Scientific Evidence Extraction
-- **Preprint:** [Preprints.org (202611.3190)](https://preprints.org)
+- **Preprint:** [[Preprints.org (202611.3190)](https://preprints.org)](https://www.preprints.org/manuscript/202611.3190)
 
 ## Install
 
