@@ -6,6 +6,11 @@
 
 Reproducible code for training SciBERT role-unit classifiers and scoring them on PubMed 200k RCT, CSAbstruct, and CODA-19. This repository contains evaluation scripts only. It does not include the paper or manuscript materials.
 
+## Paper
+
+- **Title:** EviSift: Reliable Model Selection for Scientific Evidence Extraction
+- **Preprint:** [Preprints.org (202611.3190)](https://preprints.org)
+
 ## Install
 
 ```powershell
